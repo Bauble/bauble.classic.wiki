@@ -14,10 +14,16 @@ it should become a database field.
 on creation of a taxon, the cites field is initialized from the value in the parent taxon, the user can override this.
 
 ## provenance
-provenance becomes a new table. it is initialized with the currently hard coded content, from `accession.prov_type_values`.
+provenance stays hard coded content, but we review it, from `accession.prov_type_values`.
+
+it goes from dictionary to list of pairs (so we can define the order).
 
 for wild plants, there is a further specifying option contained in `accession.wild_prov_status_values`. both tables are hard coded and for both we want to allow the user to specify other options.
 
-## 
 
+
+## UICN
+
+## condition
+* 
 # migration
