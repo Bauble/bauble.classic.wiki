@@ -84,3 +84,15 @@ plants in accessions where the accession code is within a range.
 
 > this can be useful to prepare adding pictures to plants, so you have a limited amount of plants in your selection, which will make work lighter to Bauble.
 
+## generic value matching
+
+if the query does not match the `<domain> where <condition>` pattern, it is considered as a list of values. Bauble will look for matches in most fields of all database tables. This is a very quick way to locate content in the database, and can at times deliver surprising matches.
+
+### stelis
+Stelis is a genus in the Orchidaceae family. Asking Bauble to look for `stelis` will return you also return `pseudostelis`, `pachystelis` and `apatostelis`.
+
+### 'san josé'
+
+name of a location where your garden might have organized an expedition. the selection will contain the expedition as `SourceDetail`. all accessions with it as a `Source` will be connected to the selected object.
+
+> it would be best if you give unique names to your expeditions. and be sure to incude quotes if your query is composed by more than one word, otherwise Bauble will select everything which matches any of the words. `San José` without quotes will return all matching either `san` or `josé`, more than 200 items.
