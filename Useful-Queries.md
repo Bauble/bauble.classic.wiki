@@ -55,3 +55,12 @@ plants in accessions where the accession code is within a range.
 
 > this can be useful to prepare adding pictures to plants, so you have a limited amount of plants in your selection, which will make work lighter to Bauble.
 
+### species where notes.category='CITES' OR genus.notes.category='CITES'
+all species that override the CITES classification of their family.
+
+> for Orchids, this means all species in appendix I.
+
+### accession where species.notes.category='CITES' OR species.genus.notes.category='CITES'
+
+all accessions in the a species that overrides the CITES classification of their family.
+
