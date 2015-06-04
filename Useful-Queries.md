@@ -26,6 +26,8 @@ select accessions which have not been identified further than the rank of family
 
 > this is a practice we have chosen at the Quito Botanical Garden. if your accession has not (yet) been identified at rank lower than family, you insert a fictive genus in the family, name it as 'Zzz-&lt;family_epithet without the trailing e&gt;', a 'sp' species in this fictive genus, and associate the accession to this species.
 
+> in practice? if you have orchids of which you do not know the genus, you create a 'Zzz-orchidacea' genus, and a 'Zzz-orchidacea sp' species.
+
 ### accession where species.sp like 'sp%' && ! species.genus.genus like 'zzz%'
 
 select accessions for which the genus is known, but the species is not.
