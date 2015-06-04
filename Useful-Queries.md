@@ -68,3 +68,7 @@ all species that override the CITES classification of their family.
 
 all accessions in the a species that overrides the CITES classification of their family.
 
+### genus where (notes.category='CITES' || family.notes.category='CITES') && family.family!='Orchidaceae'
+all genera with a cites classification, except orchids.
+
+> note that `AND`/`&&` has a higher operator precedence than `OR`/`||`, so you need use parenthesis to group as desired.
