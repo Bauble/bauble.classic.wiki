@@ -51,11 +51,7 @@ all accessions added during the year 2015.
 > a timestamp is an instant, not an interval, so to select all that an interval, you have to test the timestamp against the start and the end of the interval, as above. if you want to have all that was added the first of March 2014, you write have to combine an 'after' with a 'before', like in
 > `accession where _created > |datetime|2014,3,1| && _created < |datetime|2014,3,2|`
 
-### plant where accession.code > '000000' AND accession.code < '001000'
-
-plants in accessions where the accession code is within a range.
-
-> this can be useful to prepare adding pictures to plants, so you have a limited amount of plants in your selection, which will make work lighter to Bauble.
+## select based on notes content.
 
 ### species where notes.category='CITES' OR genus.notes.category='CITES'
 all species that override the CITES classification of their family.
@@ -72,3 +68,19 @@ all accessions in the a species that overrides the CITES classification of their
 all genera with a cites classification, except orchids.
 
 > note that `AND`/`&&` has a higher operator precedence than `OR`/`||`, so you need use parenthesis to group as desired.
+
+### accession where notes.category='factura' && notes.note='03072'
+
+all accessions bought on the same invoice.
+
+> This works if you have followed the practice of storing invoice numbers in notes with category 'factura'.
+> Actually the `category` part you can just leave, the invoice number will most likely be specific enough.
+
+## reducing the work load for Bauble
+
+### plant where accession.code > '000000' AND accession.code < '001000'
+
+plants in accessions where the accession code is within a range.
+
+> this can be useful to prepare adding pictures to plants, so you have a limited amount of plants in your selection, which will make work lighter to Bauble.
+
