@@ -95,4 +95,6 @@ Stelis is a genus in the Orchidaceae family. Asking Bauble to look for `stelis` 
 
 name of a location where your garden might have organized an expedition. the selection will contain the expedition as `SourceDetail`. all accessions with it as a `Source` will be connected to the selected object.
 
-> it would be best if you give unique names to your expeditions. and be sure to incude quotes if your query is composed by more than one word, otherwise Bauble will select everything which matches any of the words. `San José` without quotes will return all matching either `san` or `josé`, more than 200 items.
+> it would be best if you give unique names to your expeditions. 
+
+> be sure to incude quotes if your query is composed by more than one word, otherwise Bauble will select everything which matches any of the words. `San José` without quotes will return all matching either `san` or `josé`, more than 200 items.
