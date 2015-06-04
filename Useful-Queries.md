@@ -60,6 +60,8 @@ all species that override the CITES classification of their family.
 
 > for Orchids, this means all species in appendix I.
 
+> in bauble 1.0 you cannot use the 'cites' property of a taxon in a selection. with bauble-1.1, you will be able to write the much easier and more explicit query: `species where cites = 'I'`
+
 ### accession where species.notes.category='CITES' OR species.genus.notes.category='CITES'
 
 all accessions in the a species that overrides the CITES classification of their family.
