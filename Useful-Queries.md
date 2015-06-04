@@ -40,6 +40,18 @@ all accessions added to the database after the given timestamp.
 
 > you can use this to retrieve for example all that you have been doing the previous day, so you know where you left your work.
 
-> notice that the timestamp is an instant, not an interval, so if you want all that you did during the first of March 2014, you write have to combine an 'after' with a 'before', like in
-> `accession where _created > |datetime|2014,3,1| && _created < |datetime|2014,3,2|`
 > also note that you need put the field you are testing at the left-hand-side of the comparison, while on the right hand side of the comparison you must put a constant. you cannot put a constant on the left-hand-side nor a field on the right-hand-side of the comparison.
+
+### accession where _created > |datetime|2015,1,1| && _created < |datetime|2016,1,1|
+
+all accessions added during the year 2015.
+
+> a timestamp is an instant, not an interval, so to select all that an interval, you have to test the timestamp against the start and the end of the interval, as above. if you want to have all that was added the first of March 2014, you write have to combine an 'after' with a 'before', like in
+> `accession where _created > |datetime|2014,3,1| && _created < |datetime|2014,3,2|`
+
+### plant where accession.code > '000000' AND accession.code < '001000'
+
+plants in accessions where the accession code is within a range.
+
+> this can be useful to prepare adding pictures to plants, so you have a limited amount of plants in your selection, which will make work lighter to Bauble.
+
