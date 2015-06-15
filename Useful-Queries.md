@@ -53,6 +53,14 @@ all accessions added during the year 2015.
 
 ## select based on notes content.
 
+### species where notes.id != 0
+all species with at least a note.
+
+### accession where plants.notes.id != 0
+all accessions which have plants which have notes.
+
+> as of bauble-1.0, notes are being (mis)used to hold pictures, so the above query will help you select the accessions which have plant pictures. you can complete the query to obtain all accessions which you might hope to identify: `accession where plants.notes.id != 0 && species like 'sp%'`
+
 ### species where notes.category='CITES' OR genus.notes.category='CITES'
 all species that override the CITES classification of their family.
 
