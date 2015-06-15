@@ -59,7 +59,9 @@ all species with at least a note.
 ### accession where plants.notes.id != 0
 all accessions which have plants which have notes.
 
-> as of bauble-1.0, notes are being (mis)used to hold pictures, so the above query will help you select the accessions which have plant pictures. you can complete the query to obtain all accessions which you might hope to identify: `accession where plants.notes.id != 0 && species like 'sp%'`
+> as of bauble-1.0, notes are being (mis)used to hold pictures, so the above query will help you select the accessions which have plant pictures. you can complete the query to obtain all accessions which you might hope to identify: `accession where plants.notes.id != 0 && species.sp like 'sp%'`. 
+>
+> if you want to limit to a genus, you add the clause, for example if you want to review all masdevallia: `accession where plants.notes.id != 0 && species.sp like 'sp%' && species.genus.genus like 'masdev%'`
 
 ### species where notes.category='CITES' OR genus.notes.category='CITES'
 all species that override the CITES classification of their family.
