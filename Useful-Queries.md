@@ -32,7 +32,7 @@ select accessions which have not been identified further than the rank of family
 
 select accessions for which the genus is known, but the species is not.
 
-> by the way, the operators '&&', '||', '!', can be written also as 'AND', 'OR', 'NOT', but if you prefer the text version, note that they MUST be in upper case.
+> by the way, the operators '&&', '||', '!', can be written also as 'and', 'or', 'not', not case sensitive.
 
 ## select based on timestamp
 
@@ -44,12 +44,12 @@ all accessions added to the database after the given timestamp.
 
 > also note that you need put the field you are testing at the left-hand-side of the comparison, while on the right hand side of the comparison you must put a constant. you cannot put a constant on the left-hand-side nor a field on the right-hand-side of the comparison.
 
-### accession where _created > |datetime|2015,1,1| && _created < |datetime|2016,1,1|
+### accession where _created between |datetime|2015,1,1| and |datetime|2016,1,1|
 
 all accessions added during the year 2015.
 
 > a timestamp is an instant, not an interval, so to select all that an interval, you have to test the timestamp against the start and the end of the interval, as above. if you want to have all that was added the first of March 2014, you write have to combine an 'after' with a 'before', like in
-> `accession where _created > |datetime|2014,3,1| && _created < |datetime|2014,3,2|`
+> `accession where _created between |datetime|2014,3,1| and |datetime|2014,3,2|`
 
 ## select based on notes content.
 
